@@ -8,6 +8,7 @@ pub mod crc;
 pub mod create;
 mod elf;
 mod error;
+pub mod extract;
 pub mod header;
 mod image;
 pub mod info;
