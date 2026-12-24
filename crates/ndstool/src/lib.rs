@@ -3,14 +3,17 @@
 
 pub mod banner;
 pub mod cli;
+mod codes;
 pub mod crc;
 pub mod create;
 mod elf;
 mod error;
 pub mod header;
 mod image;
+pub mod info;
 pub mod keys;
 pub mod logo;
+pub mod secure;
 mod stream;
 
 pub use error::{Error, Result};
