@@ -1,0 +1,7 @@
+ndstool-oxide is a Rust rewrite of ndstool.
+
+Upstream: https://github.com/devkitPro/ndstool
+Based on commit: 76e8b681bb225d945a48852821e03114e6c7ce1c
+
+This is an altered version and not the original software. The upstream
+license and copyright notices apply and are kept in LICENSE.
