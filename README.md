@@ -19,13 +19,11 @@ The command is `ndstool`, with the same options and the same output files as the
 
 ## Install
 
-You need [rustup](https://rustup.rs), which reads `rust-toolchain.toml` and gets the toolchain.
+You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the toolchain that the project names.
 
 ```sh
-# get the repository
-git clone https://github.com/homebrew-oxide/ndstool-oxide
-# install ndstool
-cargo install --locked --path ndstool-oxide/crates/ndstool
+# ndstool, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/ndstool-oxide ndstool
 ```
 
 ## Quick start
