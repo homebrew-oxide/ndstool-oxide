@@ -13,3 +13,8 @@ unsafe_code = "forbid"
 
 [profile.release]
 lto = true
+
+[workspace.dependencies]
+num-bigint = "0.4"
+png = "0.18"
+sha1 = "0.10"
