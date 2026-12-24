@@ -10,6 +10,7 @@ mod elf;
 mod error;
 pub mod extract;
 pub mod header;
+pub mod hook;
 mod image;
 pub mod info;
 pub mod keys;
